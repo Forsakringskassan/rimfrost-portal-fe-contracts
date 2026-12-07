@@ -1,0 +1,10 @@
+name: Release
+
+on: [workflow_dispatch]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: Forsakringskassan/.github/.github/workflows/generic-conventional-release.yaml@1c8b290ebd7bd260f75ccca9841cf9372221e231 # main
