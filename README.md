@@ -43,3 +43,5 @@ Portalen ska aldrig skicka en prop som inte finns i kontraktet.
 ## Release
 
 Kör workflowet **Release** manuellt. Det sätter versionen utifrån commit-meddelandena ([Conventional Commits](https://www.conventionalcommits.org/)), skapar taggen och uppdaterar `CHANGELOG.md`.
+
+`version` i `package.json` uppdateras inte vid release, så lockfiler hos konsumenterna visar `0.0.0`. Den gällande versionen är git-taggen.

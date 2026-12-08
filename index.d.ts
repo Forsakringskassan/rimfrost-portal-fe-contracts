@@ -16,7 +16,13 @@ export interface PortalTaskProps {
 
 /** Props till en processvy. */
 export interface PortalProcessProps {
+  /** Handläggningens id. */
   handlaggningId?: string | null;
+  /** Aktivitetens id. */
   aktivitetId?: string | null;
+  /**
+   * Authorization-headerns värde för den inloggade handläggaren, att skicka
+   * vidare till mikrofrontendens BFF. Skickas bara om komponenten deklarerar propen.
+   */
   authorization?: string | null;
 }

@@ -1,8 +1,7 @@
 {
   "compilerOptions": {
     "strict": true,
-    "noEmit": true,
-    "skipLibCheck": false
+    "noEmit": true
   },
   "files": ["index.d.ts"]
 }
