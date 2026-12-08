@@ -2,7 +2,7 @@
   "name": "rimfrost-portal-fe-contracts",
   "version": "0.0.0",
   "private": true,
-  "description": "Kontrakt för props från rimfrost-portal-handlaggare till mikrofrontendar",
+  "description": "Kontrakt mellan rimfrost-portal-handlaggare och mikrofrontendar (props och task-done)",
   "license": "MIT",
   "types": "index.d.ts",
   "files": ["index.d.ts"],

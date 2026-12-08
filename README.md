@@ -1,13 +1,14 @@
 # rimfrost-portal-fe-contracts
 
-Kontrakt för de props som `rimfrost-portal-handlaggare` skickar till mikrofrontendar.
+Kontrakt mellan `rimfrost-portal-handlaggare` och mikrofrontendar: props som portalen skickar och eventet `task-done` som mikrofrontendar skickar tillbaka.
 
 | Typ                  | Används av                                             |
 | -------------------- | ------------------------------------------------------ |
 | `PortalTaskProps`    | En uppgifts mikrofrontend, t.ex. `rimfrost-regel-*-fe` |
 | `PortalProcessProps` | En processvy, t.ex. `rimfrost-process-*-fe`            |
+| `TaskDoneDetail`     | En mikrofrontend som skickar eventet `task-done`       |
 
-Se [index.d.ts](index.d.ts) för propsen och deras beskrivningar.
+Se [index.d.ts](index.d.ts) för typerna och deras beskrivningar.
 
 ## Installation
 
@@ -33,7 +34,7 @@ const { handlaggningId, authorization } = defineProps<PortalTaskProps>();
 
 ## Ändra kontraktet
 
-En ny, ändrad eller borttagen prop är en kontraktsändring:
+En ny, ändrad eller borttagen prop eller eventfält är en kontraktsändring:
 
 1. Ändra `index.d.ts` här och släpp en ny version.
 2. Uppdatera portalen och mikrofrontendarna till den nya versionen.
